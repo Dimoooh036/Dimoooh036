@@ -27,4 +27,3 @@
     Παρακαλω! Свяжитесь со мною!
     - По Номеру: +373 76918391 / 79205312
     - По GitHub: https://github.com/Dimoooh036
-    - По Gmail: Apelpisia0136@gmail.com
